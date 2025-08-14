@@ -1,0 +1,93 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="header-section">
+            <div class="hamburger-container">
+                <button class="hamburger-menu" id="hamburgerMenu" onclick="toggleHamburgerMenu()" title="Settings">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                <div class="hamburger-dropdown" id="hamburgerDropdown">
+                    <div class="dropdown-item" onclick="reportBug()">
+                        <span class="dropdown-icon">🐛</span>
+                        Bugs
+                    </div>
+                    <div class="dropdown-item" onclick="requestFeature()">
+                        <span class="dropdown-icon">💡</span>
+                        Feature Requests
+                    </div>
+                    <div class="dropdown-item" onclick="showAbout()">
+                        <span class="dropdown-icon">ℹ️</span>
+                        About
+                    </div>
+                    
+                     <div class="dropdown-item" id="prefItem" onclick="openPreferencesModal()" style="display: none;">
+                         <span class="dropdown-icon">⚙️</span>
+                         Preferences
+                     </div>
+                </div>
+            </div>
+            
+            <div class="title-section">
+                <h1>🏃 Athlete's Buddy</h1>
+            </div>
+            
+            <!-- Removed duplicate sign-in button; using top pinned user-section -->
+        </div>
+
+        
+
+        <!-- Preferences Modal -->
+        <div class="sign-in-modal" id="preferencesModal" style="display:none;">
+            <div class="modal-overlay" onclick="closePreferencesModal()"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Preferences</h3>
+                    <button class="modal-close" onclick="closePreferencesModal()">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-benefits" style="margin-bottom:12px;">
+                        <div class="benefit-item"><span class="benefit-icon">🎨</span> Theme</div>
+                        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+                            <label><input type="radio" name="prefTheme" value="auto"> Auto</label>
+                            <label><input type="radio" name="prefTheme" value="day"> Day</label>
+                            <label><input type="radio" name="prefTheme" value="night"> Night</label>
+                        </div>
+                    </div>
+                    <div class="modal-benefits" style="margin-bottom:12px;">
+                        <div class="benefit-item"><span class="benefit-icon">📏</span> Units</div>
+                        <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+                            <label><input type="radio" name="prefUnits" value="imperial"> Imperial (°F, mph)</label>
+                            <label><input type="radio" name="prefUnits" value="metric"> Metric (°C, km/h)</label>
+                        </div>
+                    </div>
+                    <div class="modal-benefits" style="margin-bottom:12px;">
+                        <div class="benefit-item"><span class="benefit-icon">📍</span> Default Location</div>
+                        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                            <input type="text" id="prefDefaultLocation" placeholder="City, State or Zip" style="flex:1; padding:8px 10px; border:1px solid #ddd; border-radius:8px; min-width: 220px;">
+                            <button class="preset-btn" type="button" onclick="prefUseCurrentCity()">Use current city</button>
+                            <button class="preset-btn" type="button" onclick="prefUseSearchText()">Use search</button>
+                        </div>
+                        <div style="font-size:12px; color:#777; margin-top:6px;">When signed in, we will load this location by default.</div>
+                    </div>
+                    <div style="display:flex; justify-content:flex-end; gap:8px;">
+                        <button class="preset-btn" onclick="closePreferencesModal()">Cancel</button>
+                        <button class="preset-btn" onclick="savePreferences()">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>

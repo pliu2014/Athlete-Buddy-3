@@ -1,0 +1,60 @@
+        <div class="weather-info" id="weatherInfo">
+            <div class="weather-header">
+                <div class="location-display">
+                    <div class="location-label">Location</div>                    <div class="location-name" id="currentCity">--</div>
+                </div>
+                <div class="weather-section-title">
+                    <span>Current Weather</span>
+                </div>
+                <div class="local-time">
+                    <div class="time-label">Local Time</div>
+                    <div class="time-display" id="localTime">--:--</div>
+                </div>
+            </div>
+            <div class="main-weather">
+                <div class="weather-main-display">
+                    <div class="weather-icon" id="weatherIcon"></div>
+                    <div class="temperature" id="temperature"></div>
+                    <div class="uv-index" id="uvIndex"></div>
+                </div>
+                <div class="description" id="description"></div>
+                
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <div class="detail-label">Feels Like</div>
+                        <div class="detail-value" id="feelsLike"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Humidity</div>
+                        <div class="detail-value" id="humidity"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Wind</div>
+                        <div class="detail-value wind-combined" id="windCombined"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Visibility</div>
+                        <div class="detail-value visibility-value" id="visibility"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Air Quality</div>
+                        <div class="detail-value air-quality-value" id="airQuality"></div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Precipitation</div>
+                        <div class="detail-value" id="precipitation"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hourly-forecast" id="hourlyForecast">
+                <div class="weather-section-title">Hourly Forecast</div>
+                <div class="hourly-controls">
+                    <button class="preset-btn" onclick="setHourlyTrendMode('temperature')">Temperature</button>
+                    <button class="preset-btn" onclick="setHourlyTrendMode('rain')">Rain Probability</button>
+                    <button class="preset-btn" onclick="setHourlyTrendMode('all')">All</button>
+                </div>
+                <div class="hourly-container" id="hourlyContainer"></div>
+            </div>
+
+        </div>

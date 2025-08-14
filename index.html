@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athlete's Buddy</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏃</text></svg>">
+    <!-- Google Sign-In -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <!-- Firebase (compat) for easy global usage -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js" defer></script>
+    
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    
+
+    <div class="container">
+        <!-- Pinned user controls inside the white card -->
+        <div data-include="partials/user-section.html"></div>
+        <!-- Header Section with Title and Sign-In -->
+        <div data-include="partials/header.html"></div>
+        <div data-include="partials/search.html"></div>
+
+        
+
+        <div data-include="partials/loading.html"></div>
+
+        <div data-include="partials/error-message.html"></div>
+
+        <div data-include="partials/weather-info.html"></div>
+        <div data-include="partials/forecast.html"></div>
+        <div data-include="partials/settings.html"></div>
+    </div>
+    <!-- Sign In Modal (single global, outside container to cover full viewport) -->
+    <div class="sign-in-modal" id="signInModal">
+        <div class="modal-overlay" onclick="closeSignInModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sign In</h3>
+                <button class="modal-close" onclick="closeSignInModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-benefits">
+                    <div class="benefit-item"><span class="benefit-icon">⭐</span> Save preferences</div>
+                    <div class="benefit-item"><span class="benefit-icon">☁️</span> Sync across devices</div>
+                    <div class="benefit-item"><span class="benefit-icon">🔔</span> Weather alerts (soon)</div>
+                </div>
+                <div class="sign-in-options">
+                    <div id="g_id_onload"
+                         data-client_id="965453353111-8sksbdd3o9dn40b6du9f2qejivph7elp.apps.googleusercontent.com"
+                         data-context="signin"
+                         data-ux_mode="popup"
+                         data-callback="onGoogleCredentialResponse"
+                         data-auto_prompt="false">
+                    </div>
+                    <div id="googleSignInButton"></div>
+                </div>
+                <p class="privacy-note">By continuing, you agree to basic local storage of your preferences. No external authentication is performed in this demo.</p>
+            </div>
+        </div>
+    </div>
+
+    
+<div data-include="partials/footer.html"></div>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="assets/js/main.js?v=3"></script>
+</body>
+</html> 

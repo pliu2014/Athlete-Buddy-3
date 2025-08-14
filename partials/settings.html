@@ -1,0 +1,133 @@
+        <div class="settings-panel" id="settingsPanel">
+            <div class="settings-section">
+                <h3>🏃 Activity Settings</h3>
+                
+                <!-- Activity Selection -->
+                <div class="activity-selector">
+                    <label>Choose Your Activity:</label>
+                    <div class="activity-grid">
+                        <div class="activity-card" data-activity="cycling" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🚴</div>                            <div class="activity-name">Cycle</div>
+                        </div>
+                        <div class="activity-card" data-activity="running" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🏃</div>
+                            <div class="activity-name">Run</div>
+                        </div>
+                        <div class="activity-card" data-activity="golfing" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">⛳</div>
+                            <div class="activity-name">Golf</div>
+                        </div>
+                        <div class="activity-card" data-activity="hiking" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🥾</div>
+                            <div class="activity-name">Hike</div>
+                        </div>
+                        <div class="activity-card" data-activity="swimming" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🏊</div>
+                            <div class="activity-name">Swim</div>
+                        </div>
+                        <div class="activity-card" data-activity="climbing" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🧗</div>
+                            <div class="activity-name">Climb</div>
+                        </div>
+                        <div class="activity-card" data-activity="mountainbike" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🚵</div>
+                            <div class="activity-name">Mountain Bike</div>
+                        </div>
+                        <div class="activity-card" data-activity="scubadive" role="radio" aria-checked="false" tabindex="0">
+                            <div class="activity-icon">🤿</div>
+                            <div class="activity-name">Scuba Dive</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Weather Conditions -->
+                <button type="button" class="toggle-sliders-btn" id="toggleSlidersBtn">Hide Sliders</button>
+                <div class="weather-conditions">
+                    <h4 id="weatherConditionsTitle">🌤️ Sports Weather Presets:</h4>
+                    
+                    <!-- Temperature Range -->
+                    <div class="condition-group">
+                        <label>Temperature Range (°F): <span id="tempLabel">65°F - 85°F</span></label>
+                        <div class="range-container">
+                            <div class="range-track">
+                                <div class="range-fill" id="tempFill"></div>
+                            <input type="range" id="tempMin" min="40" max="90" value="65" class="range-slider min-slider">
+                            <input type="range" id="tempMax" min="40" max="90" value="85" class="range-slider max-slider">
+                        </div>
+                        <div class="range-labels">
+                                <span>40°F</span>
+                                <span>65°F</span>
+                                <span>90°F</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wind Speed -->
+                    <div class="condition-group">
+                        <label>Max Wind Speed (mph): <span id="windLabel">15 mph</span></label>
+                        <div class="range-container">
+                            <div class="range-track">
+                                <div class="range-fill" id="windFill"></div>
+                                <input type="range" id="windSlider" min="0" max="30" value="15" class="range-slider">
+                            </div>
+
+                        <div class="range-labels">
+                                <span>0 mph</span>
+                                <span>15 mph</span>
+                                <span>30 mph</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Precipitation (for non-golf activities) -->
+                    <div class="condition-group" id="precipitationGroup">
+                        <label>Max Precipitation Probability: <span id="precipLabel">10%</span></label>
+                        <div class="range-container">
+                            <div class="range-track">
+                                <div class="range-fill" id="precipFill"></div>
+                                <input type="range" id="precipSlider" min="0" max="50" value="10" class="range-slider">
+                        </div>
+                        <div class="range-labels">
+                            <span>0%</span>
+                            <span>25%</span>
+                            <span>50%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Duration (for non-hike activities) -->
+                    <div class="condition-group" id="durationGroup">
+                        <label id="durationLabelText">Sport Duration: <span id="durationLabel">2 hours</span></label>
+                        <div class="range-container">
+                            <div class="range-track">
+                                <div class="range-fill" id="durationFill"></div>
+                                <input type="range" id="durationSlider" min="1" max="8" value="2" class="range-slider">
+                            </div>
+
+                        <div class="range-labels">
+                                <span>1 hour</span>
+                                <span>4 hours</span>
+                                <span>8 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+                <!-- Activity-Specific Settings -->
+                <div class="activity-specific" id="activitySpecific" style="display: none;">
+                    <h4 id="specificTitle">Activity Settings</h4>
+                    <div id="specificContent"></div>
+                </div>
+                </div>
+            
+            <!-- Assessment Section -->
+            <div class="assessment-section" id="assessmentSection">
+                <h4>📊 Activity Assessment</h4>
+                <div class="assessment-content" id="assessmentContent">
+                    <div class="assessment-placeholder">
+                        Select an activity to see your personalized assessment
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>

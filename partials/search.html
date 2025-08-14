@@ -1,0 +1,17 @@
+        <div class="search-container">
+            <div class="search-box">
+                <div class="input-container">
+                    <input type="text" id="cityInput" placeholder="Enter city name or zip code..." />
+                    <button onclick="clearAndReset()" class="clear-btn" id="clearBtn" title="Clear and Reset" style="display: none;">✕</button>
+                </div>
+                <button onclick="getWeather()">Search</button>
+                <button onclick="getCurrentLocation()" class="location-btn" title="Use Current Location">📍</button>
+            </div>
+            <div class="preset-cities">
+                <button class="preset-btn" onclick="searchCity('Philadelphia, Pennsylvania')">Philadelphia, PA</button>
+                <button class="preset-btn" onclick="searchCity('New York, New York')">New York, NY</button>
+                <button class="preset-btn" onclick="searchCity('San Francisco, California')">San Francisco, CA</button>
+                <button class="preset-btn" onclick="searchCity('Denver, Colorado')">Denver, CO</button>
+                <button class="preset-btn" onclick="searchCity('Seattle, Washington')">Seattle, WA</button>
+            </div>
+        </div>
